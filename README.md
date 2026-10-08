@@ -21,7 +21,7 @@ I’m especially interested in **Machine Learning, Deep Learning, Computer Visio
 
 ---
 
-## 🔥 Current Projects
+## 🔥 Current Working Project
 
 ### 🚦 AI-Based Road Safety & Traffic Violation Detection System
 **YOLO • Computer Vision • Python • OpenCV**
