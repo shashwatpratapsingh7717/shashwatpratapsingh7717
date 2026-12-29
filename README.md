@@ -20,9 +20,7 @@ I’m especially interested in **Machine Learning, Deep Learning, Computer Visio
 - 🤝 Open to collaborating on **AI/ML, Data Science, Computer Vision, GenAI, and Backend projects**
 
 ---
-
-change this with enterpriceGPT project
-🔥 Current Working Project
+Current Working Project
 🤖 EnterpriseGPT – Agentic AI-Based Enterprise Knowledge & Business Intelligence Chatbot
 Python • FastAPI • PostgreSQL • LangGraph • RAG • LLM • React
 
@@ -31,22 +29,15 @@ An AI-powered enterprise intelligence platform designed to help organizations in
 Planned capabilities:
 
 📄 Document Intelligence: Upload and query PDFs, Excel, and XML files using Hybrid RAG.
-
 💬 AI-Powered Chatbot: Answer company-related queries with contextual responses and source citations.
-
 🗄️ Natural Language to SQL: Convert user questions into SQL queries to retrieve real-time business data from PostgreSQL.
-
 🏢 Enterprise Database Integration: Manage company departments, employees, managers, administrators, roles, and permissions.
-
 🤖 Multi-Agent Orchestration: Coordinate specialized AI agents using LangGraph.
-
 📊 Business Intelligence Dashboard: Generate insights, KPIs, analytics, and visual reports.
-
 📈 Automated Report Generation: Create business reports from documents and database information.
-
 🔐 Role-Based Access Control: Provide secure, role-specific access to enterprise information.
-
 🧠 Conversation Memory: Maintain contextual conversations and improve follow-up query handling.
+
 ## 🛠️ Tech Stack
 
 ### 👨‍💻 Programming Languages
