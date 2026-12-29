@@ -21,22 +21,32 @@ I’m especially interested in **Machine Learning, Deep Learning, Computer Visio
 
 ---
 
-## 🔥 Current Working Project
+change this with enterpriceGPT project
+🔥 Current Working Project
+🤖 EnterpriseGPT – Agentic AI-Based Enterprise Knowledge & Business Intelligence Chatbot
+Python • FastAPI • PostgreSQL • LangGraph • RAG • LLM • React
 
-### 🚦 AI-Based Road Safety & Traffic Violation Detection System
-**YOLO • Computer Vision • Python • OpenCV**
+An AI-powered enterprise intelligence platform designed to help organizations interact with company documents and business databases using natural language.
 
-An AI-powered traffic monitoring system designed to detect road-safety violations from images/videos.
+Planned capabilities:
 
-**Planned capabilities:**
-- 🚗 Vehicle detection
-- 🪖 Helmet / no-helmet detection
-- 👥 Multiple-rider detection
-- 🔢 Number plate detection
-- 🚦 Traffic violation identification
-- 📹 Real-time video analysis
-- 📊 Violation analytics and reporting
+📄 Document Intelligence: Upload and query PDFs, Excel, and XML files using Hybrid RAG.
 
+💬 AI-Powered Chatbot: Answer company-related queries with contextual responses and source citations.
+
+🗄️ Natural Language to SQL: Convert user questions into SQL queries to retrieve real-time business data from PostgreSQL.
+
+🏢 Enterprise Database Integration: Manage company departments, employees, managers, administrators, roles, and permissions.
+
+🤖 Multi-Agent Orchestration: Coordinate specialized AI agents using LangGraph.
+
+📊 Business Intelligence Dashboard: Generate insights, KPIs, analytics, and visual reports.
+
+📈 Automated Report Generation: Create business reports from documents and database information.
+
+🔐 Role-Based Access Control: Provide secure, role-specific access to enterprise information.
+
+🧠 Conversation Memory: Maintain contextual conversations and improve follow-up query handling.
 ## 🛠️ Tech Stack
 
 ### 👨‍💻 Programming Languages
